@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Soham Lamb — CSE student from Kolhapur, passionate about AI/ML and Full Stack development. Building real things that work." />
+  <title>Soham Lamb — Developer & AI/ML Enthusiast</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ── NAV ── -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo"></a>
+      <ul class="nav-links" role="list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme">🌙</button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <ul class="mobile-nav" id="mobile-nav" role="list">
+      <li><a href="#about" class="mob-link">About</a></li>
+      <li><a href="#skills" class="mob-link">Skills</a></li>
+      <li><a href="#projects" class="mob-link">Projects</a></li>
+      <li><a href="#contact" class="mob-link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <!-- ── HERO ── -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <p class="hero-eyebrow">Hey, I'm</p>
+        <h1 class="hero-name">Soham<br><em>Lamb.</em></h1>
+        <p class="hero-role">Aspiring AI Engineer</p>
+        <p class="hero-bio">
+          3rd year CSE student from Kolhapur, obsessed with writing code that actually works —
+          from YOLOv5 object detectors to full-stack quiz platforms. I like clean solutions over clever ones.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn-primary" id="hero-projects-btn">See my work ↓</a>
+          <a href="mailto:sohamlamb31@gmail.com" class="btn-ghost" id="hero-email-btn">sohamlamb31@gmail.com →</a>
+        </div>
+      </div>
+
+      <div class="hero-photo">
+        <figure class="photo-wrap">
+          <img src="profile.jpg" alt="Soham Lamb" loading="eager" />
+          <figcaption>Sanjay Ghodawat College, Kolhapur · CSE '26</figcaption>
+        </figure>
+        <div class="hero-badges" aria-hidden="true">
+          <span>AI / ML</span>
+          <span>Full Stack</span>
+          <span>Python</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── ABOUT ── -->
+    <section id="about" class="about section-pad">
+      <div class="container">
+
+        <div class="about-header reveal">
+          <span class="overline">01 — About</span>
+          <h2>A bit about me</h2>
+        </div>
+
+        <div class="about-body">
+          <div class="about-story reveal">
+            <p>
+              I'm a third-year CSE student who started coding because I wanted to build something people could actually
+              use.
+              That's still the reason I do it.
+            </p>
+            <p>
+              My work sits at the intersection of AI and web — I've built real-time object detectors with YOLOv5,
+              voice-driven chatbots using Google's generative AI, full-stack quiz platforms, and RAG systems
+              that answer questions from PDFs without making things up.
+            </p>
+            <p>
+              I'm most comfortable when the problem is unclear and the solution isn't obvious. That's where the
+              interesting stuff happens.
+            </p>
+
+            <div class="about-numbers">
+              <div>
+                <span class="big-num">5+</span>
+                <span class="num-label">Projects shipped</span>
+              </div>
+              <div>
+                <span class="big-num">2+</span>
+                <span class="num-label">Years of coding</span>
+              </div>
+              <div>
+                <span class="big-num">80%</span>
+                <span class="num-label">Scored in 10th Std</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-right reveal" style="transition-delay:.12s">
+            <div class="timeline">
+              <div class="tl-row">
+                <span class="tl-year">2022</span>
+                <div class="tl-body">
+                  <strong>Started B.Tech — CSE</strong>
+                  <p>Sanjay Ghodawat College, Kolhapur. Got introduced to C, then C++, then started wondering what else
+                    was out there.</p>
+                </div>
+              </div>
+              <div class="tl-row">
+                <span class="tl-year">2023</span>
+                <div class="tl-body">
+                  <strong>First real project</strong>
+                  <p>Built a voice-driven chatbot with SpeechRecognition and Google's API. Learnt the hard way that
+                    real-world APIs don't always behave in tutorials.</p>
+                </div>
+              </div>
+              <div class="tl-row">
+                <span class="tl-year">2024</span>
+                <div class="tl-body">
+                  <strong>Dived into AI/ML</strong>
+                  <p>YOLOv5 object detection, RAG systems, full-stack platforms. Started connecting the dots between ML
+                    and web.</p>
+                </div>
+              </div>
+              <div class="tl-row tl-future">
+                <span class="tl-year">2026 →</span>
+                <div class="tl-body">
+                  <strong>Looking for a full-time role</strong>
+                  <p>Targeting AI/ML or Full Stack engineering at a product company. Placement season is coming — the
+                    prep is on.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── SKILLS ── -->
+    <section id="skills" class="skills section-pad">
+      <div class="container">
+        <div class="reveal">
+          <span class="overline">02 — Skills</span>
+          <h2>What I know</h2>
+          <p class="section-sub">Not a flex, just what I've actually used in projects.</p>
+        </div>
+
+        <!-- Unique layout: horizontal bands, not cards -->
+        <div class="skills-bands reveal" style="transition-delay:.1s">
+
+          <div class="band">
+            <span class="band-label">Languages</span>
+            <div class="band-pills">
+              <span>Python</span>
+              <span>JavaScript</span>
+              <span>C</span>
+              <span>C++</span>
+              <span>SQL</span>
+            </div>
+          </div>
+
+          <div class="band">
+            <span class="band-label">Frontend</span>
+            <div class="band-pills">
+              <span>React.js</span>
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>Vite</span>
+            </div>
+          </div>
+
+          <div class="band">
+            <span class="band-label">Backend</span>
+            <div class="band-pills">
+              <span>Node.js</span>
+              <span>Express.js</span>
+              <span>FastAPI</span>
+              <span>MySQL</span>
+              <span>REST APIs</span>
+            </div>
+          </div>
+
+          <div class="band">
+            <span class="band-label">AI / ML</span>
+            <div class="band-pills">
+              <span>YOLOv5</span>
+              <span>Scikit-learn</span>
+              <span>NumPy</span>
+              <span>Pandas</span>
+              <span>OpenCV</span>
+              <span>RAG Systems</span>
+            </div>
+          </div>
+
+          <div class="band">
+            <span class="band-label">Tools</span>
+            <div class="band-pills">
+              <span>Git & GitHub</span>
+              <span>VS Code</span>
+              <span>Supabase</span>
+              <span>Vercel</span>
+              <span>Figma</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── PROJECTS ── -->
+    <section id="projects" class="projects section-pad">
+      <div class="container">
+        <div class="reveal">
+          <span class="overline">03 — Projects</span>
+          <h2>Things I've actually built</h2>
+          <p class="section-sub">Real repos, real links, real problems that needed solving.</p>
+        </div>
+
+        <div class="projects-list">
+
+          <!-- Project 1: NebuluxArena — FEATURED / LARGE -->
+          <article class="proj-featured reveal" id="project-nebulux">
+            <div class="proj-feat-img">
+              <img src="img_nebulux.png" alt="NebuluxArena gaming platform screenshot" loading="lazy" />
+            </div>
+            <div class="proj-feat-info">
+              <span class="proj-num">01</span>
+              <h3>NebuluxArena</h3>
+              <p>
+                A competitive gaming arena platform with match lobbies, live leaderboards, and player profiles.
+                Built with Next.js + TypeScript + Supabase. Handles real-time data, contact form submissions, and
+                has a proper database setup. Actually deployed and live.
+              </p>
+              <div class="proj-tags">
+                <span>Next.js</span><span>TypeScript</span><span>Supabase</span><span>Vercel</span>
+              </div>
+              <div class="proj-links">
+                <a href="https://github.com/SohamAI99/NebuluxArena" target="_blank" rel="noopener" class="proj-link-btn"
+                  id="nebulux-github">
+                  GitHub ↗
+                </a>
+                <a href="https://nebulux-arena.vercel.app" target="_blank" rel="noopener"
+                  class="proj-link-btn proj-link-live" id="nebulux-live">
+                  Live Demo ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projects 2–3: Side by side -->
+          <div class="proj-pair">
+
+            <article class="proj-card reveal" id="project-quiz">
+              <div class="proj-card-img">
+                <img src="img_quiz.png" alt="Smart Quiz App" loading="lazy" />
+              </div>
+              <div class="proj-card-body">
+                <span class="proj-num">02</span>
+                <h3>Smart Quiz App</h3>
+                <p>Full-stack quiz platform — category questions, timer-based rounds, live leaderboard. React frontend +
+                  Node/Express backend + MySQL. Deployed on Vercel + Render.</p>
+                <div class="proj-tags">
+                  <span>React</span><span>Node.js</span><span>MySQL</span>
+                </div>
+                <div class="proj-links">
+                  <a href="https://github.com/SohamAI99/simple-quiz-application" target="_blank" rel="noopener"
+                    class="proj-link-btn" id="quiz-github">GitHub ↗</a>
+                  <a href="https://simple-quiz-application-gamma.vercel.app" target="_blank" rel="noopener"
+                    class="proj-link-btn proj-link-live" id="quiz-live">Live ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="proj-card reveal" style="transition-delay:.1s" id="project-chatbot">
+              <div class="proj-card-img">
+                <img src="img_chatbot.png" alt="Voice AI Chatbot" loading="lazy" />
+              </div>
+              <div class="proj-card-body">
+                <span class="proj-num">03</span>
+                <h3>Voice AI Chatbot</h3>
+                <p>A voice-driven conversational bot using Google's Generative AI, SpeechRecognition, and pyttsx3 TTS.
+                  Speaks back to you. Python backend, HTML/JS frontend.</p>
+                <div class="proj-tags">
+                  <span>Python</span><span>Google AI</span><span>SpeechRecognition</span>
+                </div>
+                <div class="proj-links">
+                  <a href="https://github.com/SohamAI99/chatbot-simple" target="_blank" rel="noopener"
+                    class="proj-link-btn" id="chatbot-github">GitHub ↗</a>
+                </div>
+              </div>
+            </article>
+
+          </div>
+
+          <!-- Projects 4–5: Side by side -->
+          <div class="proj-pair">
+
+            <article class="proj-card reveal" id="project-yolo">
+              <div class="proj-card-img">
+                <img src="img_yolo.png" alt="YOLOv5 Object Detection" loading="lazy" />
+              </div>
+              <div class="proj-card-body">
+                <span class="proj-num">04</span>
+                <h3>Real-Time Object Detection</h3>
+                <p>Live object detection via webcam using YOLOv5 + OpenCV + PyTorch. Detects multiple classes in
+                  real-time. GPU-accelerated, supports custom dataset training.</p>
+                <div class="proj-tags">
+                  <span>Python</span><span>YOLOv5</span><span>OpenCV</span><span>PyTorch</span>
+                </div>
+                <div class="proj-links">
+                  <a href="https://github.com/SohamAI99/aiproject99" target="_blank" rel="noopener"
+                    class="proj-link-btn" id="yolo-github">GitHub ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="proj-card reveal" style="transition-delay:.1s" id="project-rag">
+              <div class="proj-card-img">
+                <img src="img_rag.png" alt="RAG AI System" loading="lazy" />
+              </div>
+              <div class="proj-card-body">
+                <span class="proj-num">05</span>
+                <h3>RAG AI Agent</h3>
+                <p>Ask questions about any PDF and get grounded answers — no hallucinations. FastAPI backend handles
+                  ingestion, embedding, and retrieval. React chat frontend.</p>
+                <div class="proj-tags">
+                  <span>Python</span><span>FastAPI</span><span>RAG</span><span>React</span>
+                </div>
+                <div class="proj-links">
+                  <span class="proj-link-wip">Link coming soon</span>
+                </div>
+              </div>
+            </article>
+
+          </div>
+
+        </div>
+
+        <div class="projects-cta reveal">
+          <a href="https://github.com/SohamAI99" target="_blank" rel="noopener" id="github-all" class="btn-ghost">View
+            all repos on GitHub →</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── CONTACT ── -->
+    <section id="contact" class="contact section-pad">
+      <div class="container">
+        <div class="contact-grid">
+
+          <div class="contact-left reveal">
+            <span class="overline">04 — Contact</span>
+            <h2>Let's talk.</h2>
+            <p>Open to internships, collaborations, project feedback, or just a conversation. I reply fast.</p>
+
+            <div class="contact-links">
+              <a href="mailto:sohamlamb31@gmail.com" id="contact-email" class="clink">
+                <span class="clink-type">Email</span>
+                <span class="clink-val">sohamlamb31@gmail.com ↗</span>
+              </a>
+              <a href="https://linkedin.com/in/soham-lamb" target="_blank" rel="noopener" id="contact-linkedin"
+                class="clink">
+                <span class="clink-type">LinkedIn</span>
+                <span class="clink-val">linkedin.com/in/soham-lamb ↗</span>
+              </a>
+              <a href="https://github.com/SohamAI99" target="_blank" rel="noopener" id="contact-github" class="clink">
+                <span class="clink-type">GitHub</span>
+                <span class="clink-val">github.com/SohamAI99 ↗</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-right reveal" style="transition-delay:.1s">
+            <form id="contact-form" novalidate>
+              <div class="field">
+                <label for="cf-name">Name</label>
+                <input id="cf-name" name="name" type="text" placeholder="Your name" required />
+              </div>
+              <div class="field">
+                <label for="cf-email">Email</label>
+                <input id="cf-email" name="email" type="email" placeholder="you@example.com" required />
+              </div>
+              <div class="field">
+                <label for="cf-msg">Message</label>
+                <textarea id="cf-msg" name="message" placeholder="What's on your mind..." required></textarea>
+              </div>
+              <button type="submit" id="contact-submit" class="btn-primary form-btn">Send it →</button>
+            </form>
+            <div id="form-success" class="form-success hidden">
+              ✓ &nbsp;Got it! I'll get back to you soon.
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#home" class="footer-logo"></a>
+      <p>© <span id="year"></span> Soham Lamb</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
